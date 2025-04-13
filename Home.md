@@ -14,3 +14,5 @@ Multiple calls are made to these endpoints
 ### Other Recommendations
 [Enable quick actions](https://github.com/evanbacon/expo-quick-actions/)
 [Enable push notifications](https://www.npmjs.com/package/expo-notifications)
+- Clean up Keyboard events
+- Utilize Xcode's Memory Graph Debugger or Android Profiler
